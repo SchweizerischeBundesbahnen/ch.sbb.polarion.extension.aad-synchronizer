@@ -15,6 +15,7 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 public class FakeOAuth2SecurityConfiguration implements IOAuth2SecurityConfiguration {
 
@@ -124,6 +125,11 @@ public class FakeOAuth2SecurityConfiguration implements IOAuth2SecurityConfigura
             public @Nullable String description() {
                 return null;
             }
+
+            @Override
+            public @NotNull Map<String, String> customFields() {
+                return Map.of();
+            }
         };
     }
 
@@ -168,6 +174,11 @@ public class FakeOAuth2SecurityConfiguration implements IOAuth2SecurityConfigura
             @Override
             public @NotNull List<FetchableGroupNamePath> mapping() {
                 return List.of();
+            }
+
+            @Override
+            public @NotNull Set<String> excludedGroups() {
+                return Set.of();
             }
         };
     }
