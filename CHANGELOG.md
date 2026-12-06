@@ -1,5 +1,27 @@
 # Changelog
 
+## [7.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v6.2.0...v7.0.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#349](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/349)) ([d839198](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/d8391982ae583f3463ae9976db5489c4aec56301)), closes [#342](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/342)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#354](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/354)) ([34893e2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/34893e21cc78a7f776f43d5ac1ba42a80778236d))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#351](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/351)) ([4190b7f](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/4190b7ff80767bcbea2be89ddae98121397620b0))
+* **deps:** update dependency eslint-plugin-jsx-a11y-x to v0.2.1 ([#356](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/356)) ([937d427](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/937d4277e23694678deabc54e7a61da4b69070cd))
+* **deps:** update dependency globals to v17.15.0 ([#352](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/352)) ([84b5796](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/84b5796caf69b4f331ba53c663df5d64ff1f1964))
+* **deps:** update dependency playwright to v1.65.2 ([#353](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/353)) ([0e03398](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/0e03398d713b9532ad51c0053ba3f6bef28039cc))
+* **deps:** update dependency prettier to v3.10.2 ([#357](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/357)) ([3d7dc35](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/3d7dc3576899002d3fa4bafbcc7a0fb1bd559736))
+* **deps:** update dependency vite to v8.4.1 ([#355](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/355)) ([c3e8041](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/c3e8041cc40445b6bf951242e5773073d8b855b0))
+
 ## [6.2.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v6.1.0...v6.2.0) (2026-12-02)
 
 
