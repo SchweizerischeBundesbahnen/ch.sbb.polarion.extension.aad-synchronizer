@@ -1,5 +1,4 @@
 Bundle-Name: User synchronization Job between AAD and Polarion systems
-Export-Package: ch.sbb.polarion.extension.aad.synchronizer,
- ch.sbb.polarion.extension.aad.synchronizer.connector,
+Export-Package: ch.sbb.polarion.extension.aad.synchronizer.connector,
  ch.sbb.polarion.extension.aad.synchronizer.model,
  ch.sbb.polarion.extension.aad.synchronizer.service
