@@ -1,5 +1,15 @@
 # Changelog
 
+## [7.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v7.0.0...v7.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#366](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/366)) ([802bdb6](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/802bdb6a5676d9296fbb44f618661dbfe44a8ad0))
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#365](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/365)) ([a4c1ffe](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/a4c1ffeb2350d9c2d97bf43ca916c3e22cc92296))
+* **deps:** update jetty monorepo to v12.1.16 ([#361](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/361)) ([4ab4a7a](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/4ab4a7a6268f70b6188905afeadc6c5b037ec5a3))
+* update generic to 17.0.4 ([#364](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/364)) ([dffb363](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/dffb363f3e3a85978304631b34423d68213ad0e8))
+
 ## [7.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v6.2.0...v7.0.0) (2026-12-06)
 
 
