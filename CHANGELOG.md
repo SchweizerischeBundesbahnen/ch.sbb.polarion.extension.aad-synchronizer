@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v7.0.1...v7.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#370](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/370)) ([6005eca](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/6005eca85b30513c992a420a1e6153fe068b089a))
+* **deps:** update dependency vite to v8.4.2 ([#368](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/issues/368)) ([f036326](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/commit/f036326c9af1dc4a44667015df8239700c33b0e1))
+
 ## [7.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.aad-synchronizer/compare/v7.0.0...v7.0.1) (2026-12-11)
 
 
