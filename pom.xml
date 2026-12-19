@@ -83,7 +83,7 @@
         <json.version>20260814</json.version>
 
         <!-- Test dependencies -->
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <jetty.version>12.1.16</jetty.version>
         <jackson.version>2.23.1</jackson.version>
         <slf4j-api.version>2.0.20</slf4j-api.version>
