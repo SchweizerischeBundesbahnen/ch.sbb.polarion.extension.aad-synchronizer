@@ -80,7 +80,7 @@
 
         <org.osgi.framework.version>1.10.0</org.osgi.framework.version>
 
-        <json.version>20260814</json.version>
+        <json.version>20261213</json.version>
 
         <!-- Test dependencies -->
         <wiremock.version>3.13.3</wiremock.version>
